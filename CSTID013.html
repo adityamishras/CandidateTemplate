@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSTID013 - Reference Request (Banking)</title>
+    <style>
+      /* Base Styles */
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f9fafc;
+        margin: 0;
+        padding: 20px;
+        color: #333333;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        border-top: 4px solid #167fec;
+      }
+      .header {
+        padding: 30px 40px 10px;
+      }
+      .logo {
+        max-width: 180px;
+        height: auto;
+      }
+
+      .hero-section {
+        padding: 20px 40px;
+        text-align: center;
+      }
+      .hero-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #1a1a1a;
+        line-height: 1.3;
+        margin-bottom: 10px;
+      }
+
+      .content {
+        padding: 0 40px 20px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: #555555;
+      }
+
+      /* Banking Illustration */
+      .bank-graphic {
+        width: 50px;
+        height: 50px;
+        margin: 0 auto 15px;
+        opacity: 0.85;
+      }
+
+      /* Skills/Requirement Box */
+      .skills-box {
+        background-color: #f0f7ff;
+        border: 1px solid #d0e4ff;
+        border-radius: 8px;
+        padding: 25px;
+        margin: 25px 0;
+      }
+      .skill-item {
+        display: table;
+        width: 100%;
+        margin-bottom: 10px;
+      }
+      .skill-icon-cell {
+        display: table-cell;
+        width: 24px;
+        vertical-align: middle;
+      }
+      .skill-text-cell {
+        display: table-cell;
+        vertical-align: middle;
+        padding-left: 12px;
+        font-size: 14px;
+        color: #1a1a1a;
+        font-weight: 500;
+      }
+      .small-icon {
+        width: 18px;
+        height: 18px;
+      }
+
+      .footer {
+        padding: 30px 40px;
+        border-top: 1px solid #eeeeee;
+      }
+      .sig-text b {
+        color: #167fec;
+        font-size: 16px;
+      }
+
+      /* --- MOBILE RESPONSIVE MEDIA QUERY --- */
+      @media only screen and (max-width: 480px) {
+        body {
+          padding: 10px;
+        }
+        .header,
+        .hero-section,
+        .content,
+        .footer {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+        .hero-title {
+          font-size: 20px !important;
+        }
+        .content {
+          font-size: 14px !important;
+        }
+        .logo {
+          max-width: 140px !important;
+        }
+        .skills-box {
+          padding: 15px !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div class="header">
+        <img
+          src="https://www.corporatestalwarts.com/wp-content/uploads/2025/05/Corporate-Stalwarts-Full-Logo.webp"
+          alt="Corporate Stalwarts"
+          class="logo"
+        />
+      </div>
+
+      <div class="hero-section">
+        <img
+          src="https://img.icons8.com/material-outlined/96/167FEC/bank.png"
+          class="bank-graphic"
+          alt="Banking Icon"
+        />
+        <div class="hero-title">Seeking Expert Referrals</div>
+        <p style="margin: 0; color: #666">
+          Banking & Finance Opportunities at <b>${ClientName}</b>
+        </p>
+      </div>
+
+      <div class="content">
+        <p>Dear ${CandidateFirstName},</p>
+        <p>I hope you are doing well.</p>
+
+        <p>
+          We are currently working on several critical requirements for our
+          client, <b>${ClientName}</b>, specifically within their
+          <b>Banking & Finance</b> division. Given your expertise in this field,
+          I was wondering if you might have any colleagues or professional
+          acquaintances who are looking for a new opportunity?
+        </p>
+
+        <div class="skills-box">
+          <p
+            style="
+              margin: 0 0 15px;
+              font-weight: bold;
+              color: #167fec;
+              text-transform: uppercase;
+              font-size: 12px;
+              letter-spacing: 1px;
+            "
+          >
+            We are looking for expertise in:
+          </p>
+
+          <div class="skill-item">
+            <div class="skill-icon-cell">
+              <img
+                src="https://img.icons8.com/material-outlined/24/167FEC/checked-checkbox.png"
+                class="small-icon"
+                alt="Check"
+              />
+            </div>
+            <div class="text-cell">[Skill 1, e.g., Retail Banking]</div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-icon-cell">
+              <img
+                src="https://img.icons8.com/material-outlined/24/167FEC/checked-checkbox.png"
+                class="small-icon"
+                alt="Check"
+              />
+            </div>
+            <div class="text-cell">[Skill 2, e.g., Credit Risk Analysis]</div>
+          </div>
+        </div>
+
+        <p>
+          If you know someone suitable, please feel free to share their contact
+          details or have them reach out to me directly. Your professional
+          network is a valuable asset, and your referrals are greatly
+          appreciated!
+        </p>
+
+        <p>Thank you for your time and assistance.</p>
+      </div>
+
+      <div class="footer">
+        <div class="sig-text">
+          <b>${RecruiterName}</b><br />
+          Corporate Stalwarts<br />
+          <span style="font-size: 13px; color: #777777"
+            >Excellence in Talent Acquisition</span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

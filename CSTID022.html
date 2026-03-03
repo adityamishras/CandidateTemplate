@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f3f4f6;
+        margin: 0;
+        padding: 20px;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+        border-left: 5px solid #167fec;
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+      .data-table td {
+        padding: 10px;
+        border-bottom: 1px solid #f3f3f3;
+        font-size: 14px;
+      }
+      .label {
+        font-weight: bold;
+        color: #666;
+        width: 140px;
+      }
+      @media only screen and (max-width: 480px) {
+        .label {
+          width: 100px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div
+        style="padding: 25px; border-bottom: 1px solid #eee; background: #fff"
+      >
+        <div
+          style="
+            color: #167fec;
+            font-size: 11px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+          "
+        >
+          Internal System Alert
+        </div>
+        <div style="font-size: 20px; font-weight: bold; color: #1a1a1a">
+          New Application Received
+        </div>
+      </div>
+      <div style="padding: 25px">
+        <p style="margin: 0; font-size: 14px">
+          Hi ${RecruiterName}, a new candidate has applied via the website:
+        </p>
+        <table class="data-table">
+          <tr>
+            <td class="label">Candidate</td>
+            <td>${CandidateFullName}</td>
+          </tr>
+          <tr>
+            <td class="label">Position</td>
+            <td>${JobTitle}</td>
+          </tr>
+          <tr>
+            <td class="label">Experience</td>
+            <td>${YearsOfExperience}</td>
+          </tr>
+          <tr>
+            <td class="label">Email</td>
+            <td>${CandidateEmail}</td>
+          </tr>
+          <tr>
+            <td class="label">Phone</td>
+            <td>${CandidatePhone}</td>
+          </tr>
+        </table>
+        <div
+          style="
+            margin-top: 25px;
+            background: #f0f7ff;
+            padding: 15px;
+            border-radius: 6px;
+            font-size: 13px;
+            color: #167fec;
+            border: 1px solid #cfe2ff;
+          "
+        >
+          <b>Action Required:</b> Please log in to review the CV and update the
+          candidate stage.
+        </div>
+      </div>
+      <div
+        style="
+          background: #f9fafc;
+          padding: 20px;
+          text-align: center;
+          font-size: 11px;
+          color: #999;
+        "
+      >
+        Corporate Stalwarts Automation System
+      </div>
+    </div>
+  </body>
+</html>

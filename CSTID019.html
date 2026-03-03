@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f9fafc;
+        margin: 0;
+        padding: 20px;
+        color: #333333;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        border-top: 4px solid #167fec;
+      }
+      .hero-section {
+        padding: 30px 40px;
+        text-align: center;
+      }
+      .content {
+        padding: 0 40px 20px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: #555555;
+      }
+      .slot-box {
+        background: #f0f7ff;
+        border-radius: 8px;
+        padding: 20px;
+        text-align: center;
+        margin: 20px 0;
+      }
+      .pill {
+        display: inline-block;
+        background: #ffffff;
+        border: 1px solid #167fec;
+        color: #167fec;
+        padding: 8px 15px;
+        border-radius: 20px;
+        margin: 5px;
+        font-weight: bold;
+        font-size: 13px;
+      }
+      @media only screen and (max-width: 480px) {
+        .hero-title {
+          font-size: 20px !important;
+        }
+        .pill {
+          display: block;
+          margin: 10px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div class="header" style="padding: 30px 40px 10px">
+        <img
+          src="https://www.corporatestalwarts.com/wp-content/uploads/2025/05/Corporate-Stalwarts-Full-Logo.webp"
+          style="max-width: 180px"
+        />
+      </div>
+      <div class="hero-section">
+        <img
+          src="https://img.icons8.com/material-outlined/96/167FEC/calendar-plus.png"
+          style="width: 48px; height: 48px; margin-bottom: 10px"
+        />
+        <div style="font-size: 24px; font-weight: bold">
+          Interview Reschedule
+        </div>
+      </div>
+      <div class="content">
+        <p>Dear ${CandidateFirstName},</p>
+        <p>
+          Due to a scheduling conflict, we would like to reschedule your
+          interview for the <b>${JobTitle}</b> position originally planned for
+          <b>${OriginalDate}</b>.
+        </p>
+        <div class="slot-box">
+          <div class="pill">Option 1: ${Date} @ ${Time}</div>
+          <div class="pill">Option 2: ${Date} @ ${Time}</div>
+        </div>
+        <p>
+          Please let us know which slot works best, or suggest a convenient
+          time. We apologize for any inconvenience caused.
+        </p>
+      </div>
+      <div
+        class="footer"
+        style="padding: 30px 40px; border-top: 1px solid #eee"
+      >
+        <b>${RecruiterName}</b><br />Corporate Stalwarts
+      </div>
+    </div>
+  </body>
+</html>

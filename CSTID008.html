@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSTID008 - DOJ Confirmation & Pre-Joining Details</title>
+    <style>
+      /* Base Styles - Optimized for Professional Appearance */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f9fafc;
+        margin: 0;
+        padding: 20px;
+        color: #333333;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        border-top: 4px solid #167fec;
+      }
+      .header {
+        padding: 30px 40px 10px;
+      }
+      .logo {
+        max-width: 180px;
+        height: auto;
+      }
+
+      .hero-section {
+        padding: 20px 40px;
+        text-align: center;
+      }
+      .hero-title {
+        font-size: 28px;
+        font-weight: bold;
+        color: #167fec;
+        line-height: 1.3;
+        margin-bottom: 10px;
+      }
+
+      .content {
+        padding: 0 40px 20px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: #555555;
+      }
+
+      /* Joining Logistics Card */
+      .joining-info {
+        background-color: #f0f7ff;
+        border-radius: 8px;
+        padding: 25px;
+        margin: 20px 0;
+        border: 1px solid #d0e4ff;
+      }
+      .info-row {
+        display: table;
+        width: 100%;
+        margin-bottom: 10px;
+      }
+      .info-label {
+        display: table-cell;
+        font-weight: bold;
+        color: #1a1a1a;
+        width: 150px;
+      }
+      .info-value {
+        display: table-cell;
+        color: #555;
+        text-align: right;
+      }
+
+      /* Professional Checklist Styling */
+      .checklist-box {
+        background: #ffffff;
+        border: 1px solid #eeeeee;
+        border-radius: 8px;
+        padding: 25px;
+        margin-top: 20px;
+      }
+      .check-item {
+        display: table;
+        width: 100%;
+        margin-bottom: 15px;
+        border-bottom: 1px solid #f7f7f7;
+        padding-bottom: 10px;
+      }
+      .icon-cell {
+        display: table-cell;
+        width: 32px;
+        vertical-align: middle;
+      }
+      .text-cell {
+        display: table-cell;
+        vertical-align: middle;
+        padding-left: 15px;
+        font-size: 14px;
+        color: #2d3748;
+      }
+      /* Monochrome Web Icon Styling */
+      .doc-icon {
+        width: 24px;
+        height: 24px;
+        display: block;
+        opacity: 0.9;
+      }
+
+      .footer {
+        padding: 30px 40px;
+        border-top: 1px solid #eeeeee;
+      }
+      .sig-text b {
+        color: #167fec;
+        font-size: 16px;
+      }
+
+      /* --- MOBILE RESPONSIVE MEDIA QUERY --- */
+      @media only screen and (max-width: 480px) {
+        body {
+          padding: 10px;
+        }
+        .header,
+        .hero-section,
+        .content,
+        .footer {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+        .hero-title {
+          font-size: 22px !important;
+        }
+        .content {
+          font-size: 14px !important;
+        }
+        .logo {
+          max-width: 140px !important;
+        }
+        .joining-info,
+        .checklist-box {
+          padding: 15px !important;
+        }
+        .info-label,
+        .info-value {
+          display: block !important;
+          text-align: left !important;
+          width: 100% !important;
+        }
+        .info-value {
+          padding-top: 2px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div class="header">
+        <img
+          src="https://www.corporatestalwarts.com/wp-content/uploads/2025/05/Corporate-Stalwarts-Full-Logo.webp"
+          alt="Corporate Stalwarts"
+          class="logo"
+        />
+      </div>
+
+      <div class="hero-section">
+        <div class="hero-title">Welcome Aboard, ${CandidateFirstName}!</div>
+        <p style="margin: 0; color: #666; font-weight: bold">
+          We are excited to have you join ${CompanyName}.
+        </p>
+      </div>
+
+      <div class="content">
+        <p>Dear ${CandidateFirstName},</p>
+        <p>
+          Congratulations! We are thrilled to welcome you to the team. Please
+          find your joining details and onboarding requirements below:
+        </p>
+
+        <div class="joining-info">
+          <div class="info-row">
+            <div class="info-label">Joining Date:</div>
+            <div class="info-value" style="color: #167fec; font-weight: bold">
+              ${DOJDate}
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Reporting Location:</div>
+            <div class="info-value">${Location}</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Reporting Time:</div>
+            <div class="info-value">${ReportingTime}</div>
+          </div>
+        </div>
+
+        <div class="checklist-box">
+          <p
+            style="
+              margin: 0 0 20px;
+              font-weight: bold;
+              color: #167fec;
+              text-transform: uppercase;
+              font-size: 12px;
+              letter-spacing: 1px;
+            "
+          >
+            Required Originals for Verification:
+          </p>
+
+          <div class="check-item">
+            <div class="icon-cell">
+              <img
+                src="https://img.icons8.com/material-outlined/48/167FEC/briefcase.png"
+                class="doc-icon"
+                alt="Briefcase Icon"
+              />
+            </div>
+            <div class="text-cell">Relieving & Experience Certificates</div>
+          </div>
+
+          <div class="check-item">
+            <div class="icon-cell">
+              <img
+                src="https://img.icons8.com/material-outlined/48/167FEC/graduation-cap.png"
+                class="doc-icon"
+                alt="Education Icon"
+              />
+            </div>
+            <div class="text-cell">
+              Educational Certificates (10th, 12th, Degree)
+            </div>
+          </div>
+
+          <div class="check-item">
+            <div class="icon-cell">
+              <img
+                src="https://img.icons8.com/material-outlined/48/167FEC/identification-documents.png"
+                class="doc-icon"
+                alt="ID Icon"
+              />
+            </div>
+            <div class="text-cell">ID Proof (Aadhar/PAN Card)</div>
+          </div>
+
+          <div class="check-item">
+            <div class="icon-cell">
+              <img
+                src="https://img.icons8.com/material-outlined/48/167FEC/camera.png"
+                class="doc-icon"
+                alt="Photo Icon"
+              />
+            </div>
+            <div class="text-cell">Two Passport-sized Photographs</div>
+          </div>
+        </div>
+
+        <p style="margin-top: 25px">
+          Our HR team will guide you through the induction process upon arrival.
+          We look forward to seeing you soon!
+        </p>
+      </div>
+
+      <div class="footer">
+        <div class="sig-text">
+          <b>${RecruiterName}</b><br />
+          Corporate Stalwarts<br />
+          <span style="font-size: 13px; color: #777777"
+            >Excellence in Talent Acquisition</span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

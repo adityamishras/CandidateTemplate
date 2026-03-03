@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f9fafc;
+        margin: 0;
+        padding: 20px;
+        color: #333333;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        border-top: 4px solid #167fec;
+      }
+      .header {
+        padding: 30px 40px 10px;
+      }
+      .logo {
+        max-width: 180px;
+        height: auto;
+      }
+      .hero-section {
+        padding: 20px 40px;
+        text-align: center;
+      }
+      .hero-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #1a1a1a;
+        margin-bottom: 10px;
+      }
+      .content {
+        padding: 0 40px 20px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: #555555;
+      }
+      .skills-highlight {
+        background-color: #f0f7ff;
+        border: 1px solid #d0e4ff;
+        border-radius: 8px;
+        padding: 20px;
+        margin: 20px 0;
+      }
+      .footer {
+        padding: 30px 40px;
+        border-top: 1px solid #eeeeee;
+      }
+      @media only screen and (max-width: 480px) {
+        .hero-title {
+          font-size: 20px !important;
+        }
+        .content {
+          font-size: 14px !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div class="header">
+        <img
+          src="https://www.corporatestalwarts.com/wp-content/uploads/2025/05/Corporate-Stalwarts-Full-Logo.webp"
+          class="logo"
+        />
+      </div>
+      <div class="hero-section">
+        <img
+          src="https://img.icons8.com/material-outlined/96/167FEC/conference-call.png"
+          style="width: 48px; height: 48px; margin-bottom: 15px"
+        />
+        <div class="hero-title">Banking Talent Referrals</div>
+      </div>
+      <div class="content">
+        <p>Dear ${CandidateFirstName},</p>
+        <p>
+          We are currently working on multiple openings for our client,
+          <b>${ClientName}</b>, within the Banking & Financial Services domain.
+        </p>
+        <div class="skills-highlight">
+          <p
+            style="
+              margin: 0 0 10px 0;
+              font-weight: bold;
+              color: #167fec;
+              font-size: 13px;
+              text-transform: uppercase;
+            "
+          >
+            Key Areas of Interest:
+          </p>
+          <div style="font-size: 14px; color: #334155">
+            • [Skill 1]<br />• [Skill 2]<br />• [Skill 3]
+          </div>
+        </div>
+        <p>
+          If you know suitable professionals looking for a change, please feel
+          free to share their details or ask them to connect with me directly.
+          Your support is greatly appreciated.
+        </p>
+      </div>
+      <div class="footer"><b>${RecruiterName}</b><br />Corporate Stalwarts</div>
+    </div>
+  </body>
+</html>

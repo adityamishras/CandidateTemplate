@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f9fafc;
+        margin: 0;
+        padding: 20px;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        border-top: 4px solid #167fec;
+      }
+      .hero-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #1a1a1a;
+        text-align: center;
+        padding: 20px 40px 0;
+      }
+      .content {
+        padding: 20px 40px;
+        font-size: 15px;
+        color: #555;
+      }
+      .test-card {
+        background: #f0f7ff;
+        padding: 20px;
+        border-radius: 8px;
+        margin: 20px 0;
+        border: 1px solid #d0e4ff;
+      }
+      .btn {
+        display: inline-block;
+        background: #167fec;
+        color: #ffffff;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 25px;
+        font-weight: bold;
+        margin-top: 10px;
+      }
+      @media only screen and (max-width: 480px) {
+        .hero-title {
+          font-size: 20px !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div style="padding: 30px 40px 0">
+        <img
+          src="https://www.corporatestalwarts.com/wp-content/uploads/2025/05/Corporate-Stalwarts-Full-Logo.webp"
+          style="max-width: 160px"
+        />
+      </div>
+      <div class="hero-title">Technical Assessment</div>
+      <div class="content">
+        <p>Dear ${CandidateFirstName},</p>
+        <p>
+          As part of our selection process for the
+          <b>${Job_Openings.Posting_Title}</b> role, please complete the
+          assessment below:
+        </p>
+        <div class="test-card">
+          <div style="margin-bottom: 8px">
+            <b>⏱ Duration:</b> ${TestDuration}
+          </div>
+          <div style="margin-bottom: 15px">
+            <b>📅 Deadline:</b> ${TestDeadline}
+          </div>
+          <center>
+            <a href="${TestLink}" class="btn">Start Assessment</a>
+          </center>
+        </div>
+        <p>
+          If you face any technical issues, feel free to reach out to us. Good
+          luck!
+        </p>
+      </div>
+      <div style="padding: 30px 40px; border-top: 1px solid #eee">
+        <b>${RecruiterName}</b><br />Corporate Stalwarts
+      </div>
+    </div>
+  </body>
+</html>

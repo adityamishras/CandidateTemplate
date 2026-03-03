@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f9fafc;
+        margin: 0;
+        padding: 20px;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        border-top: 4px solid #167fec;
+      }
+      .content {
+        padding: 30px 40px;
+        font-size: 15px;
+        color: #555;
+      }
+      .file-box {
+        background: #f9fafc;
+        border: 1px dashed #167fec;
+        padding: 25px;
+        border-radius: 8px;
+        text-align: center;
+        margin: 20px 0;
+      }
+      @media only screen and (max-width: 480px) {
+        .hero-title {
+          font-size: 20px !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div style="padding: 30px 40px 0">
+        <img
+          src="https://www.corporatestalwarts.com/wp-content/uploads/2025/05/Corporate-Stalwarts-Full-Logo.webp"
+          style="max-width: 160px"
+        />
+      </div>
+      <div class="content">
+        <div
+          style="
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+          "
+        >
+          Update your profile
+        </div>
+        <p>Dear ${CandidateFirstName},</p>
+        <p>
+          While reviewing your profile for <b>${JobTitle}</b>, we noticed it may
+          be missing your most recent achievements.
+        </p>
+        <div class="file-box">
+          <img
+            src="https://img.icons8.com/material-outlined/48/167FEC/document.png"
+            style="opacity: 0.8; margin-bottom: 10px"
+          /><br />
+          <b style="color: #167fec">Please share your updated CV</b><br />
+          <span style="font-size: 12px; color: #999">Format: Word or PDF</span>
+        </div>
+        <p>
+          This will help us present your profile more effectively to the hiring
+          manager. Looking forward to your response.
+        </p>
+      </div>
+      <div style="padding: 30px 40px; border-top: 1px solid #eee">
+        <b>${RecruiterName}</b><br />Corporate Stalwarts
+      </div>
+    </div>
+  </body>
+</html>

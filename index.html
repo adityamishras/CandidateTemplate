@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Templates</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      /* Navbar container */
+      .navbar {
+        background-color: #1e293b;
+        overflow: hidden;
+        position: relative;
+      }
+
+      /* Brand */
+      .navbar .logo {
+        color: white;
+        font-size: 20px;
+        padding: 14px 20px;
+        display: inline-block;
+        font-weight: bold;
+      }
+
+      /* Nav links */
+      .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        padding: 12px 14px;
+        display: block;
+        font-size: 14px;
+      }
+
+      .nav-links a:hover {
+        background-color: #334155;
+      }
+
+      /* Hamburger */
+      .menu-icon {
+        display: none;
+        font-size: 26px;
+        color: white;
+        position: absolute;
+        right: 15px;
+        top: 10px;
+        cursor: pointer;
+      }
+
+      /* Mobile styles */
+      @media (max-width: 768px) {
+        .nav-links {
+          display: none;
+          flex-direction: column;
+          width: 100%;
+          background-color: #1e293b;
+        }
+
+        .nav-links.active {
+          display: flex;
+        }
+
+        .menu-icon {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">Templates</div>
+      <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="clint-holi.html">Client Holi</a>
+        <a href="holi.html">Holi</a>
+        <a href="CSTID001.html">CSTID001</a>
+        <a href="CSTID002.html">CSTID002</a>
+        <a href="CSTID003.html">CSTID003</a>
+        <a href="CSTID004.html">CSTID004</a>
+        <a href="CSTID005.html">CSTID005</a>
+        <a href="CSTID006.html">CSTID006</a>
+        <a href="CSTID007.html">CSTID007</a>
+        <a href="CSTID008.html">CSTID008</a>
+        <a href="CSTID009.html">CSTID009</a>
+        <a href="CSTID010.html">CSTID010</a>
+        <a href="CSTID011.html">CSTID011</a>
+        <a href="CSTID012.html">CSTID012</a>
+        <a href="CSTID013.html">CSTID013</a>
+        <a href="CSTID014.html">CSTID014</a>
+        <a href="CSTID015.html">CSTID015</a>
+        <a href="CSTID016.html">CSTID016</a>
+        <a href="CSTID017.html">CSTID017</a>
+        <a href="CSTID018.html">CSTID018</a>
+        <a href="CSTID019.html">CSTID019</a>
+        <a href="CSTID020.html">CSTID020</a>
+        <a href="CSTID021.html">CSTID021</a>
+        <a href="CSTID022.html">CSTID022</a>
+      </div>
+    </div>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>

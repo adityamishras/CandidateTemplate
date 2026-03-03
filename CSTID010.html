@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSTID010 - Interview Feedback – Rejected</title>
+    <style>
+      /* Base Styles */
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f9fafc;
+        margin: 0;
+        padding: 20px;
+        color: #333333;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        border-top: 4px solid #64748b; /* Neutral Slate Grey for Rejection */
+      }
+      .header {
+        padding: 30px 40px 10px;
+      }
+      .logo {
+        max-width: 180px;
+        height: auto;
+      }
+
+      .hero-section {
+        padding: 20px 40px;
+        text-align: center;
+      }
+      .hero-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #1a1a1a;
+        line-height: 1.3;
+        margin-bottom: 10px;
+      }
+
+      .content {
+        padding: 0 40px 20px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: #555555;
+      }
+
+      /* Talent Pool Box */
+      .pool-box {
+        background-color: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        padding: 20px;
+        margin: 25px 0;
+        text-align: center;
+      }
+
+      /* Professional Illustration: Folder/Archive */
+      .archive-graphic {
+        width: 40px;
+        height: 32px;
+        border: 2px solid #64748b;
+        border-radius: 4px;
+        margin: 0 auto 15px;
+        position: relative;
+        background: #fff;
+      }
+      .archive-graphic:before {
+        content: "";
+        position: absolute;
+        top: -8px;
+        left: 4px;
+        width: 16px;
+        height: 6px;
+        border: 2px solid #64748b;
+        border-bottom: none;
+        border-radius: 4px 4px 0 0;
+      }
+
+      .footer {
+        padding: 30px 40px;
+        border-top: 1px solid #eeeeee;
+      }
+      .sig-text b {
+        color: #167fec;
+        font-size: 16px;
+      }
+
+      /* --- MOBILE RESPONSIVE MEDIA QUERY --- */
+      @media only screen and (max-width: 480px) {
+        body {
+          padding: 10px;
+        }
+        .header,
+        .hero-section,
+        .content,
+        .footer {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+        .hero-title {
+          font-size: 20px !important;
+        }
+        .content {
+          font-size: 14px !important;
+        }
+        .logo {
+          max-width: 140px !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div class="header">
+        <img
+          src="https://www.corporatestalwarts.com/wp-content/uploads/2025/05/Corporate-Stalwarts-Full-Logo.webp"
+          alt="Corporate Stalwarts"
+          class="logo"
+        />
+      </div>
+
+      <div class="hero-section">
+        <div class="hero-title">Update regarding your application</div>
+        <p style="margin: 0; color: #64748b">Position: <b>${JobTitle}</b></p>
+      </div>
+
+      <div class="content">
+        <p>Dear ${CandidateFirstName},</p>
+        <p>
+          Thank you for the time and effort you put into the interview process
+          for the <b>${JobTitle}</b> role at <b>${CompanyName}</b>. It was a
+          pleasure learning more about your background and achievements.
+        </p>
+
+        <p>
+          While the team appreciated your experience, we have decided to move
+          forward with another candidate who more closely matches the specific
+          technical requirements of the role at this time.
+        </p>
+
+        <div class="pool-box">
+          <div class="archive-graphic"></div>
+          <p
+            style="
+              margin: 0;
+              font-weight: bold;
+              color: #334155;
+              font-size: 15px;
+            "
+          >
+            Staying Connected
+          </p>
+          <p style="margin: 8px 0 0; font-size: 13px; color: #64748b">
+            We will keep your profile in our talent pool for future
+            opportunities that align with your expertise.
+          </p>
+        </div>
+
+        <p>
+          We truly appreciate your interest in <b>Corporate Stalwarts</b> and
+          wish you the very best in your professional journey and upcoming
+          endeavors.
+        </p>
+      </div>
+
+      <div class="footer">
+        <div class="sig-text">
+          <b>${RecruiterName}</b><br />
+          Corporate Stalwarts<br />
+          <span style="font-size: 13px; color: #777777"
+            >Excellence in Talent Acquisition</span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
